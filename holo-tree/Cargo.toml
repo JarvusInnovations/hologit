@@ -9,7 +9,7 @@ license = "MIT"
 # Tree/object manipulation only — no networking, so gix defaults suffice
 # (drops the TLS/OpenSSL pull-in of `blocking-network-client`, easing
 # cross-compilation for the holo-tree-napi binding).
-gix = { version = "0.83" }
+gix = { version = "0.90" }
 globset = "0.4"
 toml = "0.8"
 serde = { version = "1", features = ["derive"] }

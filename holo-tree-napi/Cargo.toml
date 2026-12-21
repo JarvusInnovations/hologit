@@ -16,7 +16,7 @@ napi-derive = "2"
 holo-tree = { path = "../holo-tree" }
 # gix defaults only — the binding does no networking, so we avoid the TLS/
 # OpenSSL pull-in of `blocking-network-client` to keep cross-compilation clean.
-gix = { version = "0.83" }
+gix = { version = "0.90" }
 
 [build-dependencies]
 napi-build = "2"

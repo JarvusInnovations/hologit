@@ -17,7 +17,7 @@ holo-projector = { path = "../holo-projector" }
 # gix defaults only — the binding does no networking (fetching stays with the
 # JS host per specs/behaviors/engine-selection.md), so we avoid the TLS/
 # OpenSSL pull-in of `blocking-network-client` to keep cross-compilation clean.
-gix = { version = "0.83" }
+gix = { version = "0.90" }
 
 [build-dependencies]
 napi-build = "2"
